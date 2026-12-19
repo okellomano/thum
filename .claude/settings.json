@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.config/nvidia/**)",
+      "Bash(env)",
+      "Bash(printenv*)",
+      "Bash(cat ~/.config/nvidia/*)"
+    ]
+  }
+}
