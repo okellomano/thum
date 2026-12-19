@@ -1,1 +1,45 @@
 node_modules
+# Dependencies
+node_modules/
+
+# Secrets and local config (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output
+dist/
+build/
+.turbo/
+coverage/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+ios/
+android/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Python (AI service, Step 8)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data and uploads
+*.log
+data/
+logs/
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
